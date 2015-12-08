@@ -107,6 +107,9 @@ To be updated with comics from https://github.com/SylvainDe/ComicBookMaker/issue
 | Vector Belly | http://vectorbelly.com/ | N/A | Not yet | |
 | Translated Comics | http://translatedcomics.tumblr.com/ | N/A | Not yet | Tumblr |
 | Pandyland | http://pandyland.net/ | N/A | Not yet | |
+| DeathBulge | http://www.deathbulge.com/comics | N/A | Not yet | |
+| Hamlet's Danish | http://clayyount.com/hamlets-danish/ | N/A | Not yet | |
+
 
 
 
