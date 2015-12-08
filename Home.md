@@ -87,3 +87,26 @@ To be updated with comics from https://github.com/SylvainDe/ComicBookMaker/issue
 | The Awkward Yeti | http://theawkwardyeti.com | OK | OK | |
 | Zep World | http://zepworld.blog.lemonde.fr | OK | OK | |
 | Znoflats Comics | http://tapastic.com/series/Znoflats-Comics | OK | OK | |
+|-------|-----|--------------|----------------|------------------------|
+| Pleated Jeans | http://www.pleated-jeans.com/tag/comics/ | N/A | Not yet | Aggregates other comics |
+| Safely Endangered | http://www.safelyendangered.com/comic/the-pants-party/ | N/A | Not yet | Easel / Looks navigable |
+| Lol Nein | http://lolnein.com/2015/04/25/treeday/ | N/A | Not yet | Looks navigable |
+| Cartoons by Jim | http://www.cartoonsbyjim.com/?sid=169 | N/A | Not yet | |
+| Scott Metzger | http://www.metzgercartoons.com/ | N/A | Not yet | 
+| Itchy feet | http://www.itchyfeetcomic.com/ | N/A | Not yet | Blogger / Looks navigable |
+| Pie Comic | http://piecomic.tumblr.com/ | N/A | Not yet | Tumblr but current class does not work |
+| Happy Jar | http://www.happyjar.com/ | Hiatus | Not yet | |
+| Bizarro Comics | http://bizarrocomics.com/ | N/A | Not yet | WordPress |
+| Mr Ethan Diamond | http://mrethandiamond.tumblr.com/ | N/A | Not yet | Tumblr but current class does not work |
+| Pear Shaped Comics | http://pearshapedcomics.com/ | N/A | Not yet | Is actually a Tumblr |
+| Raindog Comics | http://raindogcomic.com/ | N/A | Not yet | Looks navigable / WordPress |
+| MercWorks | http://mercworks.net/ | N/A | Not yet | Looks navigable / WordPress / Is on Webtoons |
+| Kate or Die | http://kateordiecomics.com/ | N/A | Not yet | Looks navigable / Wordpress with Webcomics / Also has a Tumblr |
+| pdl Tumblr | http://pdlcomics.tumblr.com/ | N/A | Not yet | Actually supported via http://poorlydrawnlines.com |
+| New Yorker | http://www.newyorker.com/cartoons/daily-cartoon | N/A | Not yet | |
+| Vector Belly | http://vectorbelly.com/ | N/A | Not yet | |
+| Translated Comics | http://translatedcomics.tumblr.com/ | N/A | Not yet | Tumblr |
+| Pandyland | http://pandyland.net/ | N/A | Not yet | |
+
+
+
