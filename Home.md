@@ -87,4 +87,3 @@ To be updated with comics from https://github.com/SylvainDe/ComicBookMaker/issue
 | The Awkward Yeti | http://theawkwardyeti.com | OK | OK | |
 | Zep World | http://zepworld.blog.lemonde.fr | OK | OK | |
 | Znoflats Comics | http://tapastic.com/series/Znoflats-Comics | OK | OK | |
-|-------|-----|--------------|----------------|------------------------|
