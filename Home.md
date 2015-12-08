@@ -1,12 +1,15 @@
 List of comics, supported or not.
 
+To be updated with comics from https://github.com/SylvainDe/ComicBookMaker/issues/3
+
+
 | Comic | Url | Comic status | Support status | Additional information |
 |-------|-----|--------------|----------------|------------------------|
 | Abstruse Goose | http://abstrusegoose.com | Not updated anymore (2014) | OK | |
 | Anything Comic | http://www.anythingcomic.com | OK | OK | |
 | Argyle Sweater | http://www.gocomics.com/theargylesweater | OK | OK | |
 | Amazing Super Powers | http://www.amazingsuperpowers.com | Not updated anymore (August 2015) | OK | |
-| Aurel | http:/aurel.blog.lemonde.fr | OK | OK | |
+| Aurel | http://aurel.blog.lemonde.fr | OK | OK | |
 | Jim Benton | http://www.gocomics.com/jim-benton-cartoons | OK | OK | |
 | Berkeley Mews | http://www.berkeleymews.com | OK | OK | |
 | Biter Comics | http://www.bitercomics.com | OK | OK | |
