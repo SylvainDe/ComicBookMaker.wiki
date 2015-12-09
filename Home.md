@@ -49,7 +49,7 @@ To be updated with comics from https://github.com/SylvainDe/ComicBookMaker/issue
 | Lunar Baboon | http://www.gocomics.com/lunarbaboon | OK | OK | |
 | Lonnie Millsap | http://www.lonniemillsap.com | OK | OK | |
 | Mr. Lovenstein | http://www.mrlovenstein.com | OK | OK | |
-| NeDroid | http://nedroid.com | OK | Does not work | |
+| NeDroid | http://nedroid.com | OK | OK | |
 | Octopuns | http://www.octopuns.net | OK | OK | |
 | Off The Mark | http://www.gocomics.com/offthemark | OK | OK | |
 | Endless Origami | http://endlessorigami.com | OK | OK | |
