@@ -47,6 +47,7 @@ To be updated with comics from https://github.com/SylvainDe/ComicBookMaker/issue
 | LastPlaceComics | http://lastplacecomics.com | OK | OK | |
 | Loading Artist | http://www.loadingartist.com/latest/ | OK | OK | |
 | Lunar Baboon | http://www.gocomics.com/lunarbaboon | OK | OK | |
+| Mercworks | http://mercworks.net | OK | OK | |
 | Lonnie Millsap | http://www.lonniemillsap.com | OK | OK | |
 | Mr. Lovenstein | http://www.mrlovenstein.com | OK | OK | |
 | NeDroid | http://nedroid.com | OK | OK | |
@@ -100,7 +101,6 @@ To be updated with comics from https://github.com/SylvainDe/ComicBookMaker/issue
 | Mr Ethan Diamond | http://mrethandiamond.tumblr.com/ | N/A | Not yet | Tumblr but current class does not work |
 | Pear Shaped Comics | http://pearshapedcomics.com/ | N/A | Not yet | Is actually a Tumblr |
 | Raindog Comics | http://raindogcomic.com/ | N/A | Not yet | Looks navigable / WordPress |
-| MercWorks | http://mercworks.net/ | N/A | Not yet | Looks navigable / WordPress / Is on Webtoons |
 | Kate or Die | http://kateordiecomics.com/ | N/A | Not yet | Looks navigable / Wordpress with Webcomics / Also has a Tumblr |
 | pdl Tumblr | http://pdlcomics.tumblr.com/ | N/A | Not yet | Actually supported via http://poorlydrawnlines.com |
 | New Yorker | http://www.newyorker.com/cartoons/daily-cartoon | N/A | Not yet | |
